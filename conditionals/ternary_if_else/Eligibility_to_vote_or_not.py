@@ -1,0 +1,2 @@
+user_age = int(input("Enter your age: "))
+print("%d year is Invalid age"%user_age) if(user_age>120 or user_age<0) else(print("%d year old is minor age so you're not eligible for vote   "%user_age) if(user_age>=0 and user_age<18) else print("you are %d years old so you can vote"%user_age))

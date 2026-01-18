@@ -1,0 +1,2 @@
+num1,num2,num3 = map(int, input("Enter three number: ").split(","))
+print("%d is greatest number"%num1) if(num1>num2 and num1>num3) else(print("%d is grearest number"%num2) if(num2>num1 and num2>num1) else print("%d is greatest number "%num3) )

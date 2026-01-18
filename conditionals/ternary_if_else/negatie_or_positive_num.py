@@ -1,0 +1,2 @@
+num = int(input("Enter ther number: "))
+print("This is negative number is:  %d "%num) if(num<0) else (print("this is zero number is:  %d" %num) if(num==0) else print("This is positive number and number is: %d" %num))
